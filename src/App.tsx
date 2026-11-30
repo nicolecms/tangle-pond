@@ -2,7 +2,6 @@ import { useMemo, useState } from "react";
 import {
   Circle,
   Download,
-  Ellipse,
   Redo2,
   RotateCcw,
   Scribble,
@@ -16,7 +15,7 @@ const CANVAS_SIZE = 800;
 
 const shapeOptions: { type: ShapeType; label: string; icon: typeof Circle }[] = [
   { type: "circle", label: "Circle", icon: Circle },
-  { type: "ellipse", label: "Ellipse", icon: Ellipse },
+  { type: "ellipse", label: "Ellipse", icon: Circle },
   { type: "organic", label: "Organic", icon: Scribble },
   { type: "rounded", label: "Rounded", icon: Square },
 ];
